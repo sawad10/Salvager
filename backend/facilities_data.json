@@ -1,0 +1,13 @@
+[
+    {
+        "id": "PLACEHOLDER_001",
+        "name": "Placeholder Facility",
+        "industry_type": "Test",
+        "location": "bangalore",
+        "demand_description": "Test demand",
+        "application": "Test",
+        "preferred_state": "any",
+        "min_calorific_value": 0,
+        "payment_per_ton": 1000
+    }
+]
